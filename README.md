@@ -1,4 +1,4 @@
-# Principal Components Analysis using MNIST Datset in Python
+# Principal Components Analysis using MNIST Dataset in Python
 
 <img src="images/PCA.jpg" width="1000"/>
 
